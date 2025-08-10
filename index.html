@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vorsichtig In die Pension Radln</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Vorsichtig In die Pension Radln</h1>
+  <canvas id="gameCanvas" width="300" height="500"></canvas>
+  <div id="score">0</div>
+  <button id="musicToggle" aria-pressed="true" title="Musik umschalten (M)">Musik: An</button>
+
+  <!-- Lose overlay -->
+  <div id="loseOverlay" aria-hidden="true">
+    <div class="overlay-card" role="dialog" aria-labelledby="loseTitle" aria-describedby="loseTip">
+      <div id="loseCyclist" aria-hidden="true">🚴💥</div>
+      <div id="loseTitle">Unfall!</div>
+      <div id="loseTip">Bleib aufmerksam und halte Abstand.</div>
+      <div id="loseScore">Punkte: 0</div>
+      <button id="playAgainBtn" class="overlay-btn" autofocus>Nochmal spielen</button>
+    </div>
+  </div>
+
+  <!-- Win overlay -->
+  <div id="winOverlay" aria-hidden="true">
+    <div class="overlay-card" role="dialog" aria-labelledby="winTitle" aria-describedby="winTip">
+      <div id="winCyclist" aria-hidden="true">🚴🏁</div>
+      <div id="winTitle">Ziel erreicht!</div>
+      <div id="winTip">Starke Fahrt – sicher, schnell und smart.</div>
+      <div id="winScore">Punkte: 0</div>
+      <button id="winPlayAgainBtn" class="overlay-btn" autofocus>Nochmal spielen</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html> 
